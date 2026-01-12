@@ -1,6 +1,25 @@
 package com.meta.springprepare.calculator;
 
 public class Calculator {
+    // 한 줄 주석
+
+    /*
+    ㅁ
+    ㅁ
+    ㅁ
+    여러 문장 주석
+     */
+
+    /**
+     * [아래 코드에 대한 설명해주는 주석]
+     * 계산기 사칙 연산 함수 javadocs
+     * @param num1 : 입력값 1
+     * @param op : 연산자
+     * @param num2 : 입력값 2
+     * @return : result
+     */
+
+    //사칙 연산 기능
     public Double operate(double num1, String op, double num2){
         switch(op){
             case "*":
